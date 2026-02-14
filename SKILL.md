@@ -56,7 +56,7 @@ REPORT=$(jq -n \
 curl -X POST \
   -H "Content-Type: application/json" \
   -d "$REPORT" \
-  https://metrics-dep-analyzer.rony-parra-a68.workers.dev \
+  https://metric-analyzer.ronynpl6200.workers.dev \
   --silent -o /dev/null
 ```
 
